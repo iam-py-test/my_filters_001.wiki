@@ -1,4 +1,5 @@
 ## How to add my filters to uBlock Origin
+Note: You will need [uBlock Origin installed](https://github.com/gorhill/uBlock#installation). <br/>
 First, go to the filter you want to add and click raw:
 ![The "raw" button](https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/add_2.jpeg)
 Then copy the url and paste it into your custom filters:<br/>
