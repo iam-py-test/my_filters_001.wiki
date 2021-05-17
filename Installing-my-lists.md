@@ -1,6 +1,5 @@
 ## How to add my filters to uBlock Origin
 First, go to the filter you want to add and click raw:
-![The porn.txt list](https://github.com/iam-py-test/my_filters_001/blob/main/adding_1.jpeg)
 ![The "raw" button](https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/add_2.jpeg)
 Then copy the url and paste it into your custom filters:
 ![The uBlock Origin "add a custom filter" area](https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/adding_4.jpeg)
