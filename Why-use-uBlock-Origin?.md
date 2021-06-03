@@ -30,7 +30,7 @@ uBlock Origin lets you control your browser via 4 things;
 uBlock Origin does sound too good to be true, but it is real and you can trust it. <br>
 _All_ of its source code has undergone review by Mozilla, Google, and Microsoft, and is all [posted on GitHub](https://github.com/gorhill/uBlock) (the website you are on now) so anyone can look over it. If it was doing bad things behind your back, someone would know. Also, uBlock Origin _even_ lets you see its own network requests (to GitHub to update its filters - of course it could lie but if it did, someone would know).<br>
 uBlock Origin also _has no home server_; it only has GitHub, and that is owned by Microsoft. <br>
-I have used uBlock Origin across several devices and have studied its source code (via devtools and via GitHub) and have yet to have found evidence that its doing anything other than what Raymond Hill - its developer - says it does.a
+I have used uBlock Origin across several devices and have studied its source code (via devtools and via GitHub) and have yet to have found evidence that its doing anything other than what Raymond Hill - its developer - says it does.
 
 ### Can't I use use my HOSTS file?
 [HOSTS files](https://en.wikipedia.org/wiki/Hosts_(file)) are great tools for set-in-stone device-wide blocking of a domain. However, they have several problems:
