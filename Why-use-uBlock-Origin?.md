@@ -16,11 +16,14 @@ However, this _still_ allows me to visit `example.com`.<br>
 In uBlock Origin, adding `example.com` to my filters shows a block page:<br>
 <img alt="uBlock Origin preventing me from visiting example.com" src="https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/wiki/uBlock%20Origin%20Block%20page.jpeg" width="650"><br>
 If that had been a malware/phishing page - and I added an malware domain blocklist to AdBlock Plus - it would have _still_ allowed me to visit it and it still could infect me with ransomware.<br>
-### Why should my adblocker block websites? My antivirus/browser/firewall/browser-extension does that?
+
+### Why should my adblocker block websites? My antivirus/browser/firewall/browser-extension does that already
 Even if you do not care about blocking malware websites with uBlock Origin, it still helps to be able to block sites which are entirely ads or which are used for tracking redirects. <br>
 Also, you will find that uBlock Origin will work together with your antivirus, as it uses its own malware/phishing blocklists. There are many scam sites that _are not_ blocked by antivirus extensions and firewalls which uBlock Origin blocks _by default_. 
-### What if _I_ want to control what my browser does?
-uBlock Origin lets you control your browser via 4 things;
+
+
+### What if _I_ want to control what uBlock Origin does?
+uBlock Origin lets you control uBlock Origin via 4 things;
 1. External filters - which can be turned on/off
 2. Your own static filters - which can be added via the _my filters_ tab *
 3. Custom filters (like mine and @DandelionSprout's)
