@@ -42,6 +42,10 @@ I have used uBlock Origin across several devices and have studied its source cod
  <br>
 In my opinion, HOSTS files are good for domains which you never want requested (i.e. malware domains), but uBlock Origin is better for everyday use. <br>
 You also can use them together, which is what I have done for a while now. <br>
+
+### This sounds like an ad. Can I block it in uBlock Origin?
+Yes, by adding `||github.com/iam-py-test/my_filters_001/wiki/Why-use-uBlock-Origin%3F$document,popup` to the _my filters_ tab.
+
 <br><br>
 
 \* See this great guide by [@DandelionSprout](https://github.com/DandelionSprout) - https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md
