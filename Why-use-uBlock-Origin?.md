@@ -35,7 +35,8 @@ _All_ of its source code has undergone review by Mozilla, Google, and Microsoft,
 uBlock Origin also _has no home server_; it only has GitHub, and that is owned by Microsoft. <br>
 I have used uBlock Origin across several devices and have studied its source code (via devtools and via GitHub) and have yet to have found evidence that its doing anything other than what Raymond Hill - its developer - says it does.
 
-### Can't I use use my HOSTS file?
+
+### Can't I just use my HOSTS file?
 [HOSTS files](https://en.wikipedia.org/wiki/Hosts_(file)) are great tools for set-in-stone device-wide blocking of a domain. However, they have several problems:
 1. On almost any OS, you need ROOT access to modify it, which means you need to `sudo` it every time you need to modify it. If you don't have root access, you can not use your HOSTS file. uBlock Origin does not require root access.
 2. Things can not be blocked by url/type. With a HOSTS file, if you wanted to block `example.com/adsyouwanttoblock.js`, you need to block example.com, preventing you from using that website. That is ok for hosts used only for ads (in this example, `ads.example.net`), malware, or spyware (i.e. `googleanalytics.com`), but not ok for hosts where there is _some_ content you want. uBlock Origin lets you block `example.com/adsyouwanttoblock.js` without blocking example.com via a rule like `||example.com/adsyouwanttoblock.js$all`. Also, you can block all images from example.com without blocking `example.com/iamhelpful.js`
