@@ -1,6 +1,6 @@
 ## Supported Adblockers
 ### Anti-cookie+sign up
-uBlock Origin only.<br/>
+uBlock Origin only. This can be installed in the AdGuard browser extension, but due to a strange syntax, parts of this list will not work.<br/>
 AdBlock Plus will give you this error if you try to install it:
 
 ![AdBlock Plus error when installing Anti-cookie+sign up](https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/Imgs/Screenshot%202021-05-20%20080136.jpeg) <br/>
@@ -14,3 +14,5 @@ AdBlock plus will give you an error when installing this list. Also, AdBlock Plu
 ### Antimalware
 Supported in uBlock Origin and AdGuard.
 To use as HOSTS, use [antimalware_hosts.txt in the alternate lists folder.](https://github.com/iam-py-test/my_filters_001/blob/main/Alternative%20list%20formats/antimalware_hosts.txt)
+
+<br><br>A note about HOSTS format: While HOSTS format can be used in uBlock Origin, it is recommended that you use the normal list format instead, as it allows for url-level filtering and advanced syntax. Also, the HOSTS format is parsed differently by uBlock Origin, so you will have less protection. 
