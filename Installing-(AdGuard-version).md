@@ -9,4 +9,4 @@ Then click filters, and scroll down to _Custom_. <br>
 Click on the orange switch next to _Custom_ to enable custom filters. After that, click on _Custom_, and click _Add custom filter_<br>
 <img src="https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/wiki/ag_options_02.jpeg" width='700'><br>
 Enter the url of the filter you want to subscribe to (i.e. Pornography Blocklist) and click _next_. On the next page, click _subscribe_.
-<br> I am not sure what AdGuard's _trusted_ means, but (to my knowledge), it is not needed. 
+<br> I am not sure what AdGuard's _trusted_ option means, but (to my knowledge), it is not needed. 
