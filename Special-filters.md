@@ -8,3 +8,9 @@ _Please tell me if there is a better way to hide DDG results; this is just the o
 ### Hiding Google results
 _Please tell me if there is a better way to hide Google results; this is just the one I found via the Element Picker_<br/>
 `www.google.com##.tF2Cxc:has-text([text])`
+
+### Preventing unload prompts (any site)
+`[siteyouwantpopupsblockedon.com]##+js(aopw,window.onbeforeunload)`
+
+### Block use of `window.name`
+`[sitewhoabuseswindow.name]##+js(aopr,window.name)`
