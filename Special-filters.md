@@ -17,4 +17,5 @@ _Please tell me if there is a better way to hide Google results; this is just th
 
 ### Change the selection color
 `[website]#$#* ::selection {color:[newcolor] !important}`<br>
-If you want it to apply to all websites, use `*#$#* ::selection {color:red !important}`.<br>
+If you want it to apply to all websites, use `*#$#* ::selection {color:[newcolor] !important}`.<br>
+Replace `[newcolor]` with the color (i.e. red) and `[website]` with the website (i.e. example.com).
