@@ -14,3 +14,7 @@ _Please tell me if there is a better way to hide Google results; this is just th
 
 ### Block use of `window.name`
 `[sitewhoabuseswindow.name]##+js(aopr,window.name)`
+
+### Change the selection color
+`[website]#$#* ::selection {color:[newcolor] !important}`<br>
+If you want it to apply to all websites, use `*#$#* ::selection {color:red !important}`.<br>
