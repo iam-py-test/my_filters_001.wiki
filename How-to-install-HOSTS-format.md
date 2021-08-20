@@ -5,10 +5,11 @@ First, download the specified list. This can be done by visiting the raw url (ca
 If you have made modifications to your HOSTS file, or need to keep the contents, these instructions should be helpful.
 #### Linux
 1. Open Terminal
-2. Type `sudo nano /etc/hosts`
+2. Type `sudo nano /etc/hosts` (or use your preferred text editer)
 3. If needed, enter your password
-4. Open the downloaded list in a text editer
-5. Press Control-A and
+4. Open the downloaded list in a text editor
+5. Press Control-A and copy the contents
+6. Paste into /etc/hosts and save
 #### Windows (admin account)
 1. Open File Explorer and navigate to `C:\Windows\System32\drivers\etc\`
 2. Open the downloaded version of my list, do Control-A and copy the contents of my list
