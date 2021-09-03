@@ -1,0 +1,2 @@
+The _useless filter list_ is a filter list I created for the purpose of just being useless.<br>
+It could be used to avoid some adblocker's _No filters enabled_ warnings, or just to test if your adblocker is working
