@@ -10,9 +10,11 @@ If you have made modifications to your HOSTS file, or need to keep the contents,
 4. Open the downloaded list in a text editor
 5. Press Control-A and copy the contents
 6. Paste into /etc/hosts and save
-#### Windows (admin account)
+#### Windows 10 (admin account)
 1. Open File Explorer and navigate to `C:\Windows\System32\drivers\etc\`
 2. Open the downloaded version of my list, do Control-A and copy the contents of my list
 3. In `C:\Windows\System32\drivers\etc`, double click on `HOSTS` (no file extension) and select Notepad as the app to open it with
 4. Navigate to the bottom of the file & paste
 5. Save 
+
+I don't have access to MacOS or older Windows VMs, so I can not provide information for them
