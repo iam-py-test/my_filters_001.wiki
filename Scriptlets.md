@@ -1,3 +1,5 @@
+Note: I am not maintaining these scriptlets. They may - or may not - work.<br>
+
 ### set-cookie.js
 Sets a cookie for the specified website. <br>
 Use: `[website]##+js(cs,[cookie name],[cookie value])`
