@@ -1,9 +1,9 @@
 ## Supported Adblockers
-### Anti-cookie+sign up
+### Anti-cookie and sign up (unmaintained)
 uBlock Origin only. This can be installed in the AdGuard browser extension, but due to a strange syntax, parts of this list will not work.<br/>
 AdBlock Plus will give you this error if you try to install it:
 
-![AdBlock Plus error when installing Anti-cookie+sign up](https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/Imgs/Screenshot%202021-05-20%20080136.jpeg) <br/>
+![AdBlock Plus error when installing Anti-cookie+sign up](https://github.com/iam-py-test/my_filters_001/blob/main/wiki/loading_error.jpeg?raw=true) <br/>
 Note: I have not and will not test any of the paid options or fake unmaintained forks of main adblockers, so you will have to test them yourself. I recommend using uBlock Origin, as my lists were designed for it, and it comes with many features other adblockers do not, and is free.
 ### Pornography Blocklist
 uBlock Origin (recommended) or AdGuard works with the default list. You should use an alternative format for other extensions. <br/>
